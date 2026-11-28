@@ -1,0 +1,10 @@
+{
+  "name": "@agrosense/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup src/index.ts --format esm --platform node --target node24 --out-dir dist --clean --external mongoose --external mongodb-memory-server --external express --external socket.io --external zod --external cookie-parser --external cors --external helmet --external express-rate-limit",
+    "start": "node dist/index.js"
+  }
+}

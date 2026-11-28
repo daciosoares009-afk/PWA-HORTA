@@ -1,0 +1,8 @@
+{
+  "name": "@agrosense/simulator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  }
+}
